@@ -2,4 +2,4 @@
 
 這裡提供類似競程的執行環境，與動畫物件函式庫，讓程式在執行的同時，也能視覺化其概念
 
-[介面介紹](https://github.com/YTP-XueMoney/Frontend_new/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8)
+[介面介紹](https://github.com/YTP-XueMoney/Frontend_new/wiki/%E4%BB%8B%E9%9D%A2%E4%BB%8B%E7%B4%B9)
