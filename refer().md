@@ -2,7 +2,7 @@
 
 類似pointer，每呼叫一次refer就會呼叫其getFunc/setFunc 以 取值/設值
 
-property - `val`
+property - `val` 此refer的實際數值
 
 <details>
 <summary>範例程式</summary>
