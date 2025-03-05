@@ -14,7 +14,7 @@ property - `obj_bound bound`
 
 若arg - `noForce` 為 false，則此bound存在
 
-property - `pointer maxr, minr` 線的最大，最小長(以obj_bound實現)
+property - `pointer maxr, minr` 線的最大，最小長(以[obj_bound](https://github.com/YTP-XueMoney/Frontend_new/wiki)實現)
 
 
 
