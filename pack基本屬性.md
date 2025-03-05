@@ -8,11 +8,7 @@
 
 `svgObj` 此物件的svg物件
 
-`pointer hide` 此物件的隱藏與否
-
 `pointer fill & pointer stroke` 此物件的svg物件的fill和stroke屬性
-
-`layer` 此物件的圖層(越高表示越上面)
 
 `pointer mark` 此物件是否有被標記
 
