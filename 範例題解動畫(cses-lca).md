@@ -39,6 +39,7 @@ for (let i = 1; i < n; i++) {
     anc[i] = parseInt(input());
 }
 
+await step();
 // 加入邊
 myText.val = "adding edges";
 let a_to = [];
@@ -53,7 +54,6 @@ for (let i = 1; i < n; i++) {
 }
 
 // 讓節點往下墜(拉成一棵有根樹)
-await step();
 function gravity() {
     for (let i = 0; i < n; i++) {
         a_node[i].pos.y.val += 1;
