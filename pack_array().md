@@ -8,6 +8,8 @@ function - `pointer coord(index)` 回傳一個refer，為陣列第index格的位
 
 用法 - `myArray[i] = stuff` 像傳統陣列使用[]即可，若stuff為動畫物件，物件被固定在陣列的相對應位置上，若否，則生成一個pack_text顯示stuff內容，若該格已經有其他動畫物件存在，則會先嘗試刪除舊物件，再放入新物件
 
+property - `boxArray[i]` 背景框
+
 <details>
 <summary>範例程式</summary>
 
